@@ -11,5 +11,8 @@ public class TestGatewayApplication {
 
 		SpringApplication.run(TestGatewayApplication.class, args);
 	}
+	public void manin() {
+
+	}
 
 }
